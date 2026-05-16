@@ -1,0 +1,38 @@
+# Root gitignore for Rohi project
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+db.sqlite3
+media/
+staticfiles/
+
+# Node / React Native / Expo
+node_modules/
+.expo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.expo-shared/
+dist/
+web-build/
+
+# IDEs
+.vscode/
+.idea/
+.claude/
